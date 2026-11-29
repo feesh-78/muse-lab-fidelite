@@ -84,3 +84,8 @@ Chaque page a son widget calendrier, filtré sur l'activité du workshop (avec l
 - **À faire après validation :** publier, supprimer la page de test, ajouter le lien dans le menu, le bandeau et le hero de l'accueil.
 
 - 28/11 : les 4 visuels « gift card » dessinés sont retirés (doublon avec les cartes Bsport). Chaque colonne contient le widget Bsport, puis sa phrase descriptive.
+
+## Affiche Commercial Montigny corrigée (29/11)
+- Corrigée dans Canva sur une copie de la page 9 de « VISUEL POST LAB 26/27 » (design `DAHcTQ3BCrM`) : « DIMANCHE 6 DECEMBRE 2026 » ; photo et autres textes inchangés. Le design principal (166 pages) n est pas modifié et sa page 9 porte toujours « samedi 5 ».
+- Exporté en PNG 1080×1350 (`sources/Commercial workshop Montigny - dim 6 dec 2026 (corrige).png`) et mis en ligne : média 5277.
+- Remplace le visuel générique sur `/workshop-commercial-montigny-78/` (image et partage), dans le bloc « nos events » et sur la page Événements.
