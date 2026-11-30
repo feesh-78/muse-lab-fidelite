@@ -83,3 +83,17 @@ Sauvegardes d'avant les modifications dans la session Claude (bk/winter_20261128
   - le calendrier et son cadre prennent toute la largeur ;
   - les autres éléments de la section (titres, bouton) gardent 20 px.
   Bande blanche au-dessus de « nos events » supprimée (sélecteur sans :has imbriqué).
+
+## Menu desktop, popup (30/11)
+- **Menu desktop** (nav `1d24407`) : ajout de « Winter Season » (`f2dd159`) après « Cartes cadeaux ».
+- **Menu burger** : « Cartes cadeaux » et « Winter Season » (`bc56b2c`) apparaissent dans la liste au-dessus de 767 px. Sur smartphone, elles restent masquées au profit des vignettes.
+- **Seuils de `ml-nav-fit`** :
+  - burger de 1025 à 1600 px ;
+  - nav compacte de 1025 à 1760 px ;
+  - nav normale au-delà.
+  Aucun débordement mesuré entre 1440 et 1920 px.
+- **Popup 3509** : visuel Winter Season, titre « THE WINTER SEASON », texte de décembre et bouton « JE DÉCOUVRE ! » vers /winter-season/.
+- **Popup exclu** :
+  - des 25 pages ads (template à header masqué : workshops, soirée astro, plannings meta 78/92, souplesse 92, heels camp, urban session, special class…) ;
+  - de /winter-season/.
+  Contrôle : présent sur 25 pages classiques, absent des 27 pages ads/infos location.
