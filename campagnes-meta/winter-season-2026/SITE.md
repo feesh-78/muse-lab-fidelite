@@ -101,3 +101,5 @@ Sauvegardes d'avant les modifications dans la session Claude (bk/winter_20261128
 - 30/11 : popup harmonisé : bloc titre et image sur fond rouge #B3121F uni, titre Poppins « the winter season. », image aux coins arrondis, texte sur fond crème avec 24 px au-dessus, bouton rouge (widget de style `ml-popup-winter`).
 
 - 30/11 : menu smartphone, les vignettes sont réduites (largeur 34 %, max 160 px) et resserrées. Le bloc Winter Season se termine environ 95 px au-dessus du bas du menu (avant : environ 30 px).
+
+- 30/11 : accueil 78, phrase du bloc Montigny remplacée par « Un lieu où les danses urbaines et sensuelles permettent un apprentissage aussi physique qu’artistique. »
