@@ -97,3 +97,5 @@ Sauvegardes d'avant les modifications dans la session Claude (bk/winter_20261128
   - des 25 pages ads (template à header masqué : workshops, soirée astro, plannings meta 78/92, souplesse 92, heels camp, urban session, special class…) ;
   - de /winter-season/.
   Contrôle : présent sur 25 pages classiques, absent des 27 pages ads/infos location.
+
+- 30/11 : popup harmonisé : bloc titre et image sur fond rouge #B3121F uni, titre Poppins « the winter season. », image aux coins arrondis, texte sur fond crème avec 24 px au-dessus, bouton rouge (widget de style `ml-popup-winter`).
